@@ -11,6 +11,8 @@ A collection of reusable skills for AI coding agents. Each skill is a self-conta
 | [code-discipline](./code-discipline/) | Behavioral guardrails for disciplined coding. Four principles: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution. |
 | [visual-plan](./visual-plan/) | Create repository-owned visual implementation plans and review them through a loopback-only local Plan viewer. |
 | [visual-recap](./visual-recap/) | Turn implemented changes into repository-owned visual recaps reviewed through the loopback-only local Plan viewer. |
+| [superhuman-newsletter](./superhuman-newsletter/) | Fetch Superhuman AI newsletter posts and turn them into short digests, recaps or link roundups. Needs Python 3. |
+| [yt-transcript](./yt-transcript/) | Fetch the transcript of a YouTube video as plain text, to summarize or ask questions about. Needs yt-dlp. |
 
 ## Installation
 
@@ -50,4 +52,4 @@ skill-name/
 
 ## License
 
-MIT
+There is no license for the whole repo. Some skills carry their own `LICENSE` file, for example [visual-plan](./visual-plan/LICENSE) and [visual-recap](./visual-recap/LICENSE) (MIT).
